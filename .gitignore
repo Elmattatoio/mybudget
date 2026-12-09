@@ -1,0 +1,18 @@
+# Dipendenze e build: si ricreano con npm install / npm run build
+node_modules/
+dist/
+
+# File personali, non fanno parte del software
+*.pdf
+testo
+
+# Backup ed export dei dati (non devono mai finire nel repository)
+mybudget-backup-*.json
+*.csv
+*.xlsx
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/
